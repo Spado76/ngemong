@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- IDs for dynamically created views -->
+    <item name="incomeContainer" type="id" />
+    <item name="houseQuestion2Container" type="id" />
+</resources>
